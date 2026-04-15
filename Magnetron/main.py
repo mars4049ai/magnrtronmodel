@@ -89,9 +89,9 @@ def main():
     all_metrics.update(m4)
 
     # Модель 5 — Транспорт атомов (МК)
-    # run() возвращает (metrics, flux_density, r_cent)
+    # run() возвращает (metrics, flux_density_opt, r_cent, flux_density_std)
     result5 = atom_transport.run()
-    m5, flux_density, r_cent = result5
+    m5, flux_density, r_cent, flux_density_std = result5
     all_metrics.update(m5)
 
     # Модель 6 — Осаждение (используем поток из Модели 5)
