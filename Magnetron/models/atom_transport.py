@@ -366,7 +366,7 @@ def run():
     ax3.set_title('Угловые распределения\ncosθ vs cos^n θ', va='bottom', pad=15)
     ax3.legend(fontsize=8, loc='lower left', bbox_to_anchor=(1.05, 0.0))
 
-    plt.tight_layout()
+    plt.tight_layout(rect=[0, 0, 1, 0.95])
 
     # Возвращаем 4-tuple: оптимум, стандарт, бины
     return metrics, flux_density_opt, r_cent, flux_density_std
