@@ -74,7 +74,7 @@ def run(flux_density=None, r_cent=None):
     if flux_density is None or r_cent is None:
         from models.atom_transport import run_transport
         from constants import N_MC_ATOMS
-        r_hit, E_hit, _, n_hit = run_transport(N_MC_ATOMS, rng=rng)
+        r_hit, E_hit, _, n_hit, _ = run_transport(N_MC_ATOMS, rng=rng)
         eta = n_hit / N_MC_ATOMS
 
         n_rbins  = 40
